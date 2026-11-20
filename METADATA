@@ -1,0 +1,15 @@
+name: "json-c"
+description: "A JSON implementation in C."
+third_party {
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2026
+    month: 12
+    day: 28
+  }
+  identifier {
+    type: "Git"
+    value: "https://github.com/json-c/json-c"
+    version: "f7e6672f27340509de70101450d03e51ae093607"
+  }
+}
